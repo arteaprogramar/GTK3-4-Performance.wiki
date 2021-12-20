@@ -13,7 +13,7 @@ Be very careful when using the following commands. It is recommended that you ha
 * Be or have administrative access
 
 ```sh
-su
+$ su
 ```
 
 
@@ -22,9 +22,9 @@ su
 1. How to remove Gnome Software?
 
 ```sh
-systemctl status packagekit
-systemctl stop packagekit
-systemctl mask packagekit
-yum remove PackageKit*
-mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
+$ systemctl status packagekit
+$ systemctl stop packagekit
+$ systemctl mask packagekit
+$ yum remove PackageKit*
+$ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
