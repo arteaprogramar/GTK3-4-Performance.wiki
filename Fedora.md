@@ -1,6 +1,6 @@
 ## Guide for Fedora 31+
 
-1. How to remove Gnome Software?
+#### How to remove Gnome Software?
 
 ```sh
 $ systemctl status packagekit
@@ -10,7 +10,7 @@ $ yum remove PackageKit*
 $ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
 
-2. How to remove Evolution processes (Mail, Calendar, etc)?
+#### How to remove Evolution processes (Mail, Calendar, etc)?
 
 ```sh
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.Evolution-alarm-notify.desktop
@@ -30,15 +30,15 @@ exclude=evolution*
 # Save changes
 ```
 
-3. Disable unnecessary processes from startup
+#### Disable unnecessary processes from startup
 
 ```sh
-## If you don't need Remote Access
+# If you don't need Remote Access
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Sharing.desktop
 
-## If you do not require the use of SmartCard
+# If you do not require the use of SmartCard
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Smartcard.desktop
 
-## If you do not require the use of SIM / Modem cards
+# If you do not require the use of SIM / Modem cards
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
 ```
