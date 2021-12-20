@@ -7,6 +7,8 @@ The current wiki is intended to help you optimize processes in your GNULinux dis
 
 Be very careful when using the following commands. It is recommended that you have a basic understanding of how some commands work so that you can reverse your actions.
 
+![Before](https://github.com/arteaprogramar/GTK3-4-Performance/blob/master/ss/a.png)
+
 
 **Requirements**
 
