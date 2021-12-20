@@ -17,6 +17,8 @@ Evolution is a personal information management application that provides integra
 
 ```sh
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.Evolution-alarm-notify.desktop
+$ mv /usr/lib64/evolution/ /usr/lib64/evolution-disable
+$ mv /usr/lib64/evolution-ews/ /usr/lib64/evolution-ews-disable
 $ mv /usr/lib64/evolution-data-server/ /usr/lib64/evolution-data-server-disable
 $ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
@@ -96,5 +98,5 @@ GRUB_CMDLINE_LINUX="quiet"
 Grub rebuild
 
 ```sh
-$  grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
+$  grub2-mkconfig -o /boot/efi/EFI/centos/grub.cfg
 ```
