@@ -50,7 +50,7 @@ $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Smartcard.de
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
 ```
 
-#### How to disable unnecessary Tracker 3 processes?
+#### How to disable unnecessary Gnome-Tracker processes?
 
 Tracker is a filesystem indexer, metadata storage system and search tool. Tracker provides searching and indexing functionality for the GNOME desktop environment and beyond.
 
