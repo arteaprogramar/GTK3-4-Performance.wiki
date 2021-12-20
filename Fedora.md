@@ -8,7 +8,7 @@ GNOME Software is a utility for installing the applications and updates on Linux
 $ systemctl status packagekit
 $ systemctl stop packagekit
 $ systemctl mask packagekit
-$ yum remove PackageKit*
+$ dnf remove PackageKit*
 $ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
 
