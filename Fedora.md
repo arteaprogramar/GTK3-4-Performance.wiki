@@ -2,6 +2,8 @@
 
 #### How to remove Gnome Software?
 
+GNOME Software is a utility for installing the applications and updates on Linux.
+
 ```sh
 $ systemctl status packagekit
 $ systemctl stop packagekit
@@ -11,6 +13,8 @@ $ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
 
 #### How to remove Evolution processes (Mail, Calendar, etc)?
+
+Evolution is a personal information management application that provides integrated mail, calendaring and address book functionality. Check the Privacy Policy sub-page for a general information about user data usage. 
 
 ```sh
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.Evolution-alarm-notify.desktop
@@ -44,4 +48,23 @@ $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Smartcard.de
 
 # If you do not require the use of SIM / Modem cards
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
+```
+
+#### How to disable unnecessary Tracker 3 processes?
+
+Tracker is a filesystem indexer, metadata storage system and search tool. Tracker provides searching and indexing functionality for the GNOME desktop environment and beyond.
+
+```sh
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-extract.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-apps.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-fs.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-fs-3.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-rss-3.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-user-guides.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-store.desktop
+
+$ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files crawling-interval -2
+$ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files enable-monitors false
+$ yes | LANG=C tracker reset --hard
+$ sed -i 's/X-GNOME-Autostart-enabled=.*/X-Gnome-Autostart-enabled=false/' /etc/xdg/autostart/tracker-store.desktop
 ```
