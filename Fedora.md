@@ -9,7 +9,6 @@ $ systemctl status packagekit
 $ systemctl stop packagekit
 $ systemctl mask packagekit
 $ dnf remove PackageKit*
-$ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
 
 #### How to remove Evolution processes (Mail, Calendar, etc)?
@@ -19,6 +18,7 @@ Evolution is a personal information management application that provides integra
 ```sh
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.Evolution-alarm-notify.desktop
 $ mv /usr/lib64/evolution-data-server/ /usr/lib64/evolution-data-server-disable
+$ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
 
 Edit `/etc/dnf/dnf.conf` to prevent the system from updating and restoring `Evolution`
