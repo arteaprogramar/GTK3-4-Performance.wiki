@@ -68,3 +68,33 @@ $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Fi
 $ yes | LANG=C tracker reset --hard
 $ sed -i 's/X-GNOME-Autostart-enabled=.*/X-Gnome-Autostart-enabled=false/' /etc/xdg/autostart/tracker-store.desktop
 ```
+
+#### How to remove Plymouth? 
+
+Plymouth is a free bootsplash for Linux supporting animations using Direct Rendering Manager (DRM) and KMS driver. It gets packed into the initrd. 
+
+Plymouth remove
+
+```sh
+$ dnf -y remove plymouth*
+```
+
+Open `/etc/default/grub`
+
+```sh
+$ nano /etc/default/grub
+```
+
+Edit file `/etc/default/grub` with nano and REMOVE "rhgb" from `GRUB_CMDLINE_LINUX="rhgb quiet"`
+
+```sh
+GRUB_CMDLINE_LINUX="rhgb quiet"
+# to
+GRUB_CMDLINE_LINUX="quiet"
+```
+
+Grub rebuild
+
+```sh
+$  grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
+```
