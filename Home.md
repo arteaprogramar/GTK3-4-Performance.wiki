@@ -20,4 +20,4 @@ $ su
 ### Table of contents
 
 * [Guide Fedora]( https://github.com/arteaprogramar/GTK3-4-Performance/wiki/Fedora)
-* [Guide CentOS 9 Stream](https://github.com/arteaprogramar/GTK3-4-Performance/wiki/CentOS-9-Stream)
+* [Guide CentOS Stream 9](https://github.com/arteaprogramar/GTK3-4-Performance/wiki/CentOS-Stream-9)
