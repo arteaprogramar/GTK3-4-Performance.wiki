@@ -21,14 +21,17 @@ Edit `/etc/dnf/dnf.conf` to prevent the system from updating and restoring `Evol
 
 ```sh
 $ nano /etc/dnf/dnf.conf
+```
 
-# Open file and add next line
+Open file and add next line
+
+```sh
 ....
 exclude=evolution*
 ...
-
-# Save changes
 ```
+
+Save changes
 
 #### Disable unnecessary processes from startup
 
