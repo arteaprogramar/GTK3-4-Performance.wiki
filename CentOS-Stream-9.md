@@ -1,4 +1,4 @@
-## Guide for Fedora 31+
+## Guide for CentOS Stream 9
 
 #### How to remove Gnome Software?
 
