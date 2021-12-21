@@ -18,7 +18,6 @@ Evolution is a personal information management application that provides integra
 ```sh
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.Evolution-alarm-notify.desktop
 $ mv /usr/lib64/evolution-data-server/ /usr/lib64/evolution-data-server-disable
-$ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 ```
 
 Edit `/etc/dnf/dnf.conf` to prevent the system from updating and restoring `Evolution`
@@ -55,6 +54,8 @@ $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
 Tracker is a filesystem indexer, metadata storage system and search tool. Tracker provides searching and indexing functionality for the GNOME desktop environment and beyond.
 
 ```sh
+$ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
+
 $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-extract.desktop
 $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-apps.desktop
 $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-fs.desktop
