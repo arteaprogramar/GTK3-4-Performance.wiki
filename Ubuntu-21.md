@@ -11,6 +11,17 @@ $ systemctl mask packagekit
 $ apt-get remove PackageKit*
 ```
 
+### How to remove Snap Store? (Optional Remove Snap/Snapd Store)
+
+Snap refers to both the snap command and a snap installation file. A snap bundles an application and all its dependents into one compressed file.
+
+```sh
+$ systemctl disable snapd
+$ systemctl stop snapd
+$ systemctl mask snapd
+$ apt-get autoremove --purge snapd
+```
+
 #### How to remove Evolution processes (Mail, Calendar, etc)?
 
 Evolution is a personal information management application that provides integrated mail, calendaring and address book functionality. Check the Privacy Policy sub-page for a general information about user data usage. 
