@@ -70,25 +70,10 @@ Plymouth is a free bootsplash for Linux supporting animations using Direct Rende
 Plymouth remove
 
 ```sh
-$ dnf -y remove plymouth*
+$ apt-get remove plymouth*
 ```
-
-Open `/etc/default/grub`
-
-```sh
-$ nano /etc/default/grub
-```
-
-Edit file `/etc/default/grub` with nano and REMOVE "rhgb" from `GRUB_CMDLINE_LINUX="rhgb quiet"`
-
-```sh
-GRUB_CMDLINE_LINUX="rhgb quiet"
-# to
-GRUB_CMDLINE_LINUX="quiet"
-```
-
 Grub rebuild
 
 ```sh
-$  grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
+$  grub-mkconfig -o /boot/grub/grub.cfg
 ```
