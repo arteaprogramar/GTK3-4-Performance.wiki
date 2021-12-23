@@ -47,6 +47,9 @@ $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Smartcard.de
 
 # If you do not require the use of SIM / Modem cards
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
+
+# If you do not require Wacom Tablets
+$ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wacom.desktop
 ```
 
 #### How to disable unnecessary Gnome-Tracker processes?
