@@ -41,15 +41,20 @@ Save changes
 ```sh
 # If you don't need Remote Access
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Sharing.desktop
+$ sed -i 's/X-GNOME-AutoRestart=true/X-GNOME-AutoRestart=false/' /etc/xdg/autostart/org.gnome.SettingsDaemon.Sharing.desktop
 
 # If you do not require the use of SmartCard
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Smartcard.desktop
+$ sed -i 's/X-GNOME-AutoRestart=true/X-GNOME-AutoRestart=false/' /etc/xdg/autostart/org.gnome.SettingsDaemon.Smartcard.desktop
 
 # If you do not require the use of SIM / Modem cards
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
+$ sed -i 's/X-GNOME-AutoRestart=true/X-GNOME-AutoRestart=false/' /etc/xdg/autostart/org.gnome.SettingsDaemon.Wwan.desktop
 
 # If you do not require Wacom Tablets
 $ echo "Hidden=true" >> /etc/xdg/autostart/org.gnome.SettingsDaemon.Wacom.desktop
+$ sed -i 's/X-GNOME-AutoRestart=true/X-GNOME-AutoRestart=false/' /etc/xdg/autostart/org.gnome.SettingsDaemon.Wacom.desktop
+
 ```
 
 #### How to disable unnecessary Gnome-Tracker processes?
