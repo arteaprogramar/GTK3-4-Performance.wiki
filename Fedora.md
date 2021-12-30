@@ -59,13 +59,7 @@ Tracker is a filesystem indexer, metadata storage system and search tool. Tracke
 ```sh
 $ mv /usr/libexec/tracker-miner-fs-3 /usr/libexec/tracker-miner-fs-3-disable
 
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-extract.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-apps.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-fs.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-fs-3.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-rss-3.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-user-guides.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker-store.desktop
+$ echo "Hidden=true" >> /etc/xdg/autostart/tracker*.desktop
 
 $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files crawling-interval -2
 $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files enable-monitors false
