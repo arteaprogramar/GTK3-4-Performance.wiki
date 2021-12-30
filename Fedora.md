@@ -70,7 +70,7 @@ $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-store.desktop
 $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files crawling-interval -2
 $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files enable-monitors false
 $ yes | LANG=C tracker reset --hard
-$ sed -i 's/X-GNOME-Autostart-enabled=.*/X-Gnome-Autostart-enabled=false/' /etc/xdg/autostart/tracker-store.desktop
+$ sed -i 's/X-GNOME-Autostart-enabled=.*/X-Gnome-Autostart-enabled=false/' /etc/xdg/autostart/tracker*.desktop
 ```
 
 #### How to remove Plymouth? 
