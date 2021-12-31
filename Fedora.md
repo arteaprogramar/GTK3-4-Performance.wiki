@@ -66,7 +66,6 @@ $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-fs-3.desktop
 $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-rss-3.desktop
 $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-miner-user-guides.desktop
 $ echo "Hidden=true" >> /etc/xdg/autostart/tracker-store.desktop
-$ echo "Hidden=true" >> /etc/xdg/autostart/tracker*.desktop
 
 $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files crawling-interval -2
 $ dbus-launch --exit-with-session gsettings set org.freedesktop.Tracker.Miner.Files enable-monitors false
