@@ -100,5 +100,6 @@ GRUB_CMDLINE_LINUX="quiet"
 Grub rebuild
 
 ```sh
-$  grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
+$ grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
+$ grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
